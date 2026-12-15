@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "4.15.0"
+  version: "4.15.1"
   python_check_max: "3.15"
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/p/platformdirs/platformdirs-${{ version }}.tar.gz
-  sha256: 9eec30ef2018b9ce6c5644a64c9d87b3dbc2329dd759747bc61e5683238971c4
+  sha256: 37a065fca59e22cfaa8774a1782e1583323c7675f6c2561f69a015d6669f6251
 
 build:
   number: 0
